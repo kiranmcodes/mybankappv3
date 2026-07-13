@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>PEOPLES BANK Home page</title>
+</head>
+
+<body style="background-color:azure">
+    <fieldset>
+    <header>
+        <h1>
+                <font color="cornflowerblue">PEOPLES</font>
+                <font color="darkblue"> BANK</font>
+        </h1>
+        <h3>
+            <nav>
+            <table border="1" width="15%" cellspacing="0" cellpadding="10">
+                <tr style="background-color: cornflowerblue;">
+                <td><a href="index.html">Home</a></td>
+                <td><a href="loans.html">Loans</a></td>
+                <td><a href="branches.html">Branches</a></td></tr></table>
+            </nav>
+        </h3>
+        <h3>
+            <nav>
+            <table border="1" width="100%" cellspacing="0" cellpadding="10">
+                <tr style="background-color: cornflowerblue;">
+              <td><a href="registration_form.html">Register</a></td>
+              <td><a href="login_form.html">Login</a></td>
+              <td><a href="loan_eligibility_check.html">Loan Eligibility</a></td>
+              <td><a href="emi_calculator.html">EMI Calculator</a></td>
+              <td><a href="creditcard_application.html">Credit Card Apply</a></td>
+              <td><a href="customer_profile_update.html">Profile Update</a></td>
+              <td><a href="branch_feedback.html">Feedback     </a></td>
+              <td><a href="new_account.html">New Account</a></td></tr></table>
+            </nav>
+        </h3>
+    </header>
+    <hr>
+    <main>
+        <form action="login_form.html" method="post">
+            <table cellpadding="10" cellspacing="0" border="1" width="40%" align="center">
+                <thead style="background-color: cornflowerblue;">
+                    <tr>
+                        <th colspan="2">
+                            Loan Eligibility Form
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><label for="name">Customer Name</label></td>
+                        <td><input name="Customer Name" id="name" type="text"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="income">Annual Income</label></td>
+                        <td><input type="number" name="Annual Income" id="income"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="ongoingemi">Existing EMI</label></td>
+                        <td><input type="text" id="ongoingemi" name="Existing EMI"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="dob">Date of Birth</label></td>
+                        <td><input type="date" id="DOB" name="Date of Birth"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="emplyement" id="gender">Employement</label></td>
+                        <td>
+                            <label for="job">Job</label>
+                            <input type="radio" id="job" value="Job" name="Employement">
+                            <label for="business" >Business</label>
+                            <input type="radio" id="business" value="Business" name="Employement">
+                            <label for="unemployed" >Unemployed</label>
+                            <input type="radio" id="unemployed" value="Unemployed" name="Employement">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="acc-type">Loan Type</label></td>
+                        <td><select>
+                                <option value="home">Home</option>
+                                <option value="car">Car</option>
+                                <option value="personal">Personal</option>
+                                <option value="educaion">Educaion</option>
+                            </select></td>
+                    </tr>
+                    <tr>
+                        <td><label for="amount">Loan Amount</label></td>
+                        <td><input type="number" id="aadhaar" name="Aadhaar"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="pan">PAN Upload</label></td>
+                        <td><input type="file" id="pan" name="Pan"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="address">Address</label></td>
+                        <td><textarea id="address"></textarea></td>
+                    </tr>
+                    <tr>
+                        <td><label for="terms">Terms</label></td>
+                        <td><input type="checkbox" name="Terms" id="terms">I hearbt Accept the terms<br> and conditions
+                            of PEOPLES<br>BANK</td>
+                    </tr>
+                    <tr style="background-color: cornflowerblue;" align="center">
+                        <td colspan="2"><input type="submit" value="Submit"> <input type="reset"
+                                value="Reset"></td>
+                    </tr>
+                </tbody>
+                <tfoot></tfoot>
+            </table>
+        </form>
+    </main><hr>
+    <footer>
+        <font color="cornflowerblue">
+            <center> copyright&copy; 2003 Peoples Bank. All rights reserved.</center>
+        </font>
+    </footer>
+    </fieldset>
+</body>
+
+</html>
